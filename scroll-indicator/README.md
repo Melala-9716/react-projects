@@ -1,16 +1,69 @@
-# React + Vite
+# Scroll Indicator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive React project that displays the user's scroll progress as a percentage and a vertical progress indicator.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Displays scroll progress as a percentage.
+- Updates the indicator while scrolling.
+- Custom vertical scroll indicator.
+- Responsive page layout.
+- Reusable React components.
+- Automatically cleans up the scroll event listener.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Tailwind CSS
+- Vite
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+│   ├── ScrollIndicator.jsx
+│   └── PageContent.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+## How It Works
+
+The project uses React's `useState` and `useEffect` hooks.
+
+- `useState` stores the current scroll progress.
+- `useEffect` adds and removes the scroll event listener.
+- The scroll position is converted into a percentage.
+- The percentage controls the position of the vertical indicator.
+
+## Installation and Setup
+
+1. Clone the repository.
+2. Navigate to the project folder.
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## What I Learned
+
+- Managing state with React.
+- Using the `useEffect` hook.
+- Working with browser scroll events.
+- Calculating scroll progress.
+- Passing data between components using props.
+- Separating UI into reusable components.
+
+---
+
+**Built with React and Tailwind CSS.**
