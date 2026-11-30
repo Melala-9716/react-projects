@@ -1,16 +1,49 @@
-# React + Vite
+# Tabs Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple interactive Tabs application built with React. Users can switch between three tabs to display different content dynamically.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Three clickable tabs.
+- Dynamic content switching.
+- Active tab selection.
+- React state management using `useState`.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
 
-## Expanding the ESLint configuration
+## How It Works
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The application uses React's `useState` hook to track the currently selected tab.
+
+When a user clicks a tab, the active tab state changes, and the corresponding content is displayed.
+
+## Installation and Setup
+
+1. Clone the repository.
+2. Navigate to the project folder.
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## What I Learned
+
+- Managing component state with `useState`.
+- Handling click events in React.
+- Rendering content conditionally.
+
+---
+
+**Built with React and JavaScript.**
